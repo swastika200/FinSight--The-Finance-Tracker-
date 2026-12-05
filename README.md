@@ -2,7 +2,7 @@
 
 \<p align="center">   \<strong>Track • Analyze • Achieve\</strong>\<br/>   \<em>Take control of your money with smart insights into your income, expenses, savings, and budget.\</em> \</p>
 
-\<p align="center">   \<img src="FinSight Personal Finance Dashboard Poster.png" alt="FinSight Project Poster" width="100%"/> \</p>
+\<p align="center">   \<img src="https://github.com/swastika200/FinSight--The-Finance-Tracker-/tree/main" alt="FinSight Project Poster" width="100%"/> \</p>
 
 ---
 
