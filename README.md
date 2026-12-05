@@ -1,7 +1,3 @@
-# 💰 FinSight – Personal Finance Tracker | FY 2026
-
-<div align="center">
-
 # 💰 FinSight – Personal Finance Tracker
 
 ### Track • Analyze • Achieve
@@ -11,6 +7,12 @@
 </div>
 
 ---
+
+<div align="center">
+
+![FinSight Project Poster](Dashboard_Poster.png)
+
+</div>
 
 ## 📌 Project Overview
 
