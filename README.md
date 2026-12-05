@@ -149,6 +149,6 @@ B.Tech Computer Science Graduate | Aspiring Business & Data Analyst
 
 ---
 
-\<p align="center">
-&#x20; \*\*FinSight – Plan Better. Save More. Achieve Financial Freedom.\*\*
-\</p>
+---
+
+### 💜 FinSight – Plan Better. Save More. Achieve Financial Freedom.
