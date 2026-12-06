@@ -132,7 +132,7 @@ FinSight-Excel-Dashboard/
 
 ## 🔗 Project Links
 
--📊 **Live Dashboard:** [View FinSight on Excel Online] (https://1drv.ms/x/c/51241e5826083e20/IQBRMj3A1SFTSqXfceac-OH_AZSapxwog5y7JuOt4e2k7ik?e=t4u0C7)
+-📊 **Live Dashboard:** [View FinSight on Excel Online](https://1drv.ms/x/c/51241e5826083e20/IQBRMj3A1SFTSqXfceac-OH_AZSapxwog5y7JuOt4e2k7ik?e=t4u0C7)
 
 -💻 **GitHub Repository:** [FinSight – Excel Dashboard](https://github.com/swastika200/FinSight--The-Finance-Tracker-)
 
