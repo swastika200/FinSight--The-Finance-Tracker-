@@ -109,6 +109,7 @@ Based on the dashboard's displayed metrics and visualizations:
 
 FinSight--The-Finance-Tracker-/
 │
+
 ├── Dashboard.png
 
 ├── Dashboard_Poster.png
