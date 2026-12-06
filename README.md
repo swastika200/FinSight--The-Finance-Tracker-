@@ -51,18 +51,9 @@ Without a consolidated tracking system, individuals may struggle to:
 ## 📊 Dashboard Preview
 
 The dashboard provides a comprehensive view of personal finances through the following visualizations:
-
-### Dashboard Screenshots
-## 📊 Dashboard Preview
-
 Explore the FinSight Personal Finance Dashboard, developed using Microsoft Excel.
 
-### Full Dashboard
-
 ![FinSight Personal Finance Dashboard](Dashboard.png)
-
-### Key Dashboard Components
-
 
 ### Key Dashboard Components
 
