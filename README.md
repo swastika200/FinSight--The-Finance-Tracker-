@@ -1,18 +1,12 @@
 # 💰 FinSight – Personal Finance Tracker
 
-<div align="center">
-
-![FinSight Project Poster](Dashboard_Poster.png)
-
-</div>
+<p align="center">
+  <img src="Dashboard_Poster.png" width="100%" alt="FinSight Project Poster">
+</p>
 
 ### Track • Analyze • Achieve
 
 *Take control of your money with smart insights into your income, expenses, savings, and budget.*
-
-</div>
-
----
 
 
 
@@ -108,6 +102,7 @@ Based on the dashboard's displayed metrics and visualizations:
 - Centralized financial KPI monitoring.
 
 FinSight--The-Finance-Tracker-/
+
 │
 
 ├── Dashboard.png
@@ -143,7 +138,7 @@ FinSight--The-Finance-Tracker-/
 
 B.Tech Computer Science Graduate | Aspiring Business & Data Analyst
 
-- 📧 Email: [swastikamayee482@gmail.com](mailto\:swastikamayee482@gmail.com)
+- 📧 Email: [swastikamayee482@gmail.com](mailto:swastikamayee482@gmail.com)
 - 💻 GitHub: [github.com/swastika200](https://github.com/swastika200)
 - 🔗 LinkedIn: [linkedin.com/in/swastikamayee](https://www.linkedin.com/in/swastikamayee/)
 
