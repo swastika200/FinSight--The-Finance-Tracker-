@@ -51,7 +51,7 @@ Without a consolidated tracking system, individuals may struggle to:
 ## 📊 Dashboard Preview
 
 The dashboard provides a comprehensive view of personal finances through the following visualizations:
-![Dashboard](Dashboard_Screenshots/FinSight_Dashboard.png)
+![Dashboard](Dashboard_Screenshots/Screenshot 2026-12-05 232948.png)
 ### Dashboard Screenshots
 
 
