@@ -134,7 +134,7 @@ FinSight-Excel-Dashboard/
 
 - 📊 **Live Dashboard:** [View FinSight on Excel Online](ADD_YOUR_ONEDRIVE_SHARING_LINK)
 - 💻 **GitHub Repository:** [FinSight – Excel Dashboard](ADD_YOUR_GITHUB_REPOSITORY_LINK)
-- 📥 **Excel Workbook:** [Download Dashboard](FinSight_Dashboard.xlsx)
+- 📥 **Excel Workbook:** [Download Dashboard](https://1drv.ms/x/c/51241e5826083e20/IQBRMj3A1SFTSqXfceac-OH_AZSapxwog5y7JuOt4e2k7ik?e=t4u0C7)
 
 ## 👩‍💻 Connect With Me
 
