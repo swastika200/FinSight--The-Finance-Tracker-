@@ -1,5 +1,11 @@
 # 💰 FinSight – Personal Finance Tracker
 
+<div align="center">
+
+![FinSight Project Poster](Dashboard_Poster.png)
+
+</div>
+
 ### Track • Analyze • Achieve
 
 *Take control of your money with smart insights into your income, expenses, savings, and budget.*
@@ -8,11 +14,7 @@
 
 ---
 
-<div align="center">
 
-![FinSight Project Poster](Dashboard_Poster.png)
-
-</div>
 
 ## 📌 Project Overview
 
@@ -105,20 +107,13 @@ Based on the dashboard's displayed metrics and visualizations:
 - Payment method analysis.
 - Centralized financial KPI monitoring.
 
-## 📂 Project Structure
-
-```text
-FinSight-Excel-Dashboard/
+FinSight--The-Finance-Tracker-/
 │
-├── FinSight_Dashboard.xlsx
-│
-├── FinSight_Project_Poster.png
-│
-├── Dashboard_Screenshots/
-│   └── FinSight_Dashboard.png
-│
+├── Dashboard.png
+├── Dashboard_Poster.png
+├── Finance_full_project.xlsx
+├── finance project dataset.xlsx
 └── README.md
-```
 
 ## 🚀 How to Use
 
@@ -132,11 +127,9 @@ FinSight-Excel-Dashboard/
 
 ## 🔗 Project Links
 
--📊 **Live Dashboard:** [View FinSight on Excel Online](https://1drv.ms/x/c/51241e5826083e20/IQBRMj3A1SFTSqXfceac-OH_AZSapxwog5y7JuOt4e2k7ik?e=t4u0C7)
-
--💻 **GitHub Repository:** [FinSight – Excel Dashboard](https://github.com/swastika200/FinSight--The-Finance-Tracker-)
-
--📥 **Excel Workbook:** [Download FinSight Dashboard](./Finance_full_project.xlsx)
+- 📊 **Live Dashboard:** [View FinSight on Excel Online](https://1drv.ms/x/c/51241e5826083e20/IQBRMj3A1SFTSqXfceac-OH_AZsapxwog5y7JuOt4e2k7ik?e=t4u0C7)
+- 💻 **GitHub Repository:** [Explore FinSight Project](https://github.com/swastika200/FinSight--The-Finance-Tracker-)
+- 📥 **Excel Workbook:** [Download FinSight Dashboard](./Finance_full_project.xlsx)
 
 ## 👩‍💻 Connect With Me
 
